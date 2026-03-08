@@ -1,0 +1,5 @@
+{
+  "name": "VANI — Voice AI Coach",
+  "description": "A high-end voice AI communication coach for job interviews, presentations, and more.",
+  "requestFramePermissions": ["microphone"]
+}

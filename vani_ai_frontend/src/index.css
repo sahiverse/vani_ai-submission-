@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Instrument+Serif:ital@0;1&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#0a0a0f] text-white/90 font-sans antialiased;
+  }
+}
+
+@keyframes pulse-teal {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.05); opacity: 0.8; }
+}
+
+@keyframes fume-rise {
+  0% { transform: translateY(100%) scaleX(1); opacity: 0; }
+  50% { opacity: 0.5; }
+  100% { transform: translateY(-20%) scaleX(1.5); opacity: 0; }
+}
+
+.animate-pulse-teal {
+  animation: pulse-teal 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.mic-glow {
+  box-shadow: 0 0 40px rgba(0, 229, 204, 0.3);
+}
+
+.fume {
+  position: absolute;
+  bottom: 0;
+  width: 20px;
+  height: 100px;
+  background: linear-gradient(to top, #00e5cc, transparent);
+  filter: blur(10px);
+  border-radius: 50%;
+  animation: fume-rise 2s infinite ease-out;
+}
